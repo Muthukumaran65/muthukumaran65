@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Muthukumaran! 👋
 
-<!--
-**Muthukumaran65/muthukumaran65** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.Sc. Computer Science Student (2025–2027)
 
-Here are some ideas to get you started:
+💻 Aspiring Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- Currently learning Python and software development.
+- Interested in building practical applications.
+- Improving my problem-solving and programming skills.
+- Exploring Flutter app development.
+
+## Technical Skills
+- Python
+- C
+- C++
+- SQL
+- Flutter
+
+## Projects
+- Tea Shop Billing Application
+- Python Programming Practice
+
+## Connect with Me
+- GitHub: https://github.com/muthukumaran65
+
